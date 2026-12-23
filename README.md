@@ -1,20 +1,24 @@
 # Taller de Integración Profesional IPSS
 
-**Enrique González Venegas**  
-Técnico en Informática, Instituto Profesional San Sebastián
+**Asignatura** — Taller de Integración Profesional  
+**Profesora** — Sthephania Videla Mendoza  
+**Estudiante** — Enrique González Venegas  
+**Carrera** — Técnico en Informática  
+**Institución** — Instituto Profesional San Sebastián  
 
-## Proyecto de práctica profesional
+## Práctica profesional en Regcheq
 
-El proyecto aborda tres tareas operacionales que requerían intervención manual. El objetivo fue reducir el tiempo dedicado a estas tareas y conservar la confirmación humana antes de modificar una cuenta.
+El proyecto busca reducir el tiempo dedicado a tres tareas operacionales y mantener la confirmación humana antes de modificar una cuenta.
 
-| Proceso | Funcionamiento | Evidencia en el informe |
+[Ver la muestra funcional en PDF](Muestra_funcional_Regcheq_Enrique_Gonzalez.pdf)
+
+| Página | Proceso | Evidencia |
 | --- | --- | --- |
-| Reportes | Una solicitud por chat inicia una consulta de solo lectura y la generación de un Excel. | Anexo A y figuras 9 y 10 |
-| Activaciones | El solicitante revisa la cuenta y confirma o cancela el cambio en el hilo. | Anexo B y figuras 11 y 14 |
-| Extracción semanal | Una tarea programada los lunes obtiene registros y los consolida en Excel. | Anexo C y figura 4 |
+| 1 | Reportes en Excel | Solicitud por chat, resumen y archivo adjunto. |
+| 2 | Activación de carga masiva | Vista previa, confirmación del solicitante y comprobante del cambio. |
+| 3 | Extracción semanal | Simulación con datos ficticios del archivo consolidado. |
+| 4 | Resultados | Métricas de la instancia de n8n y ahorro semanal estimado en reportería. |
 
-## Alcance del repositorio
+## Confidencialidad
 
-Esta versión contiene la descripción académica del proyecto. La incorporación de los scripts y flujos queda pendiente de la revisión del material autorizado para difusión.
-
-Las pruebas descritas en la sección 6 del informe distinguen los casos observados en operación de la revisión del código de extracción semanal. Los ejemplos destinados a la evaluación deben utilizar datos ficticios y credenciales externas al repositorio.
+Por motivos de confidencialidad, este repositorio no incluye el código fuente de Regcheq ni los archivos de configuración de sus flujos de n8n. La muestra utiliza capturas anonimizadas y datos ficticios para explicar el funcionamiento de las automatizaciones sin revelar información de clientes ni credenciales internas.
